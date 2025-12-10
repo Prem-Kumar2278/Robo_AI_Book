@@ -1,0 +1,107 @@
+/**
+ * Copyright (c) 2017-present, Facebook, Inc.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */
+
+/* You can override the default Docusaurus variables here. */
+:root {
+  --ifm-color-primary: #25c2a0;
+  --ifm-color-primary-dark: #21af90;
+  --ifm-color-primary-darker: #1fa588;
+  --ifm-color-primary-darkest: #1a8870;
+  --ifm-color-primary-light: #29d5b0;
+  --ifm-color-primary-lighter: #32d8b4;
+  --ifm-color-primary-lightest: #4fddbf;
+  --ifm-code-font-size: 95%;
+}
+
+/* Educational-specific styles */
+.educational-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Styles for learning objectives */
+.learning-objectives {
+  background-color: #f8f9fa;
+  border-left: 4px solid #007bff;
+  padding: 1rem;
+  margin: 1.5rem 0;
+}
+
+.learning-objectives h4 {
+  margin-top: 0;
+  color: #007bff;
+}
+
+/* Styles for key concepts */
+.key-concept {
+  background-color: #fff3cd;
+  border-left: 4px solid #ffc107;
+  padding: 1rem;
+  margin: 1.5rem 0;
+}
+
+.key-concept h4 {
+  margin-top: 0;
+  color: #856404;
+}
+
+/* Styles for hands-on exercises */
+.lab-exercise {
+  background-color: #d1ecf1;
+  border-left: 4px solid #17a2b8;
+  padding: 1rem;
+  margin: 1.5rem 0;
+}
+
+.lab-exercise h4 {
+  margin-top: 0;
+  color: #0c5460;
+}
+
+/* APA citation styles */
+.apa-citation {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  margin: 0.5rem 0;
+}
+
+/* Code block improvements for educational content */
+.admonition {
+  margin-bottom: 1rem;
+}
+
+.admonition-content {
+  font-size: 0.95rem;
+}
+
+/* Responsive design for educational content */
+@media (max-width: 768px) {
+  .doc-content {
+    padding: 0 1rem;
+  }
+}
+
+/* Additional styles for textbook navigation */
+.table-of-contents {
+  font-size: 0.9rem;
+}
+
+/* Styles for diagrams and illustrations */
+.diagram-container {
+  text-align: center;
+  margin: 2rem 0;
+  padding: 1rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+}
+
+/* Custom styling for code examples in educational context */
+.code-example-title {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #333;
+}

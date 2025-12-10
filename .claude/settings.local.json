@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(findstr /m \"title:\" docsmodule-1*.md)"
+    ]
+  }
+}

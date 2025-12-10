@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Docusaurus build artifacts
+.build/
+dist/
+docusaurus.config.js.swp
+docusaurus.config.js~swp
+.docusaurus/
+
+# Production build
+build/
+
+# Development
+.env*
+.nyc_output/
+coverage/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TypeScript
+tsconfig.tsbuildinfo
+*.tsbuildinfo
+
+# ESLint
+.eslintcache
+
+# Temporary files
+*.tmp
+*.temp

@@ -1,0 +1,63 @@
+# ROS 2 Architecture Diagram Description
+
+## The Robotic Nervous System
+
+```
+                    +---------------------+
+                    |   Human Operator    |
+                    +---------------------+
+                              |
+                              v
+                    +---------------------+
+                    |   Command Center    |
+                    |  (High-level Tasks) |
+                    +---------------------+
+                              |
+                              v
+          +-------------------+-------------------+
+          |                                       |
+    +-----------+                           +-----------+
+    |  Planner  |                           |  Monitor  |
+    | (Path,    |                           | (Sensors, |
+    | Actions)  |                           | Status)   |
+    +-----------+                           +-----------+
+          |                                       |
+          v                                       v
+    +-----------+                           +-----------+
+    |  Control  | <-----------------------> |  Safety  |
+    | (Motion,  |    Communication Bus    | (Limits,  |
+    | Actions)  |    (ROS 2 Topics)       | Checks)   |
+    +-----------+                           +-----------+
+          |                                       |
+          +-------------------+-------------------+
+                              |
+                              v
+                    +---------------------+
+                    |    Actuator Layer   |
+                    | (Motors, Grippers,  |
+                    |  Displays, etc.)    |
+                    +---------------------+
+                              |
+                              v
+                    +---------------------+
+                    |    Sensing Layer    |
+                    | (Cameras, LIDAR,    |
+                    |  IMU, Touch, etc.)  |
+                    +---------------------+
+```
+
+## Key Components:
+
+1. **Nodes**: Individual processes (rectangular boxes)
+2. **Topics**: Communication buses (arrows with labels)
+3. **Services**: Request-response channels (dotted lines)
+4. **Parameters**: Configuration data (dashed lines)
+5. **Actions**: Goal-oriented communication (bidirectional arrows)
+
+## Nervous System Analogy:
+
+- **Sensory Neurons** → Sensors publishing to topics
+- **Motor Neurons** → Commands sent to actuators
+- **Interneurons** → Processing nodes that connect sensors to actuators
+- **Brain/Cerebellum** → High-level planning and control nodes
+- **Spinal Cord** → Communication infrastructure (DDS)
